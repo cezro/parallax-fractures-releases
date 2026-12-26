@@ -10,16 +10,18 @@ or Linux.
 
 [![Teaser video](pictures/teaser.jpg)](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)
 
-**[Teaser video](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)**: 66 seconds of game footage with sound (MP4, 225 MB, downloads when clicked). Contains flashing lights.
+**[Teaser video](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)**: 66 seconds of game footage with sound (MP4, 225 MB, downloads when clicked). Contains flashing lights. It was recorded with 0.1.0, before the fighters got their new looks.
 
-This is a first playtest version. Balance, hit boxes and animation are still changing. If something feels wrong or breaks,
+This is an early playtest version, now 0.2.0. Balance, hit boxes and animation are still changing. If something feels wrong or breaks,
 please [write it down here](https://github.com/cezro/parallax-fractures-releases/issues): who you played, what you
 pressed and what happened.
 
 | | |
 |---|---|
-| ![Overseer cuts Phantom](pictures/corz.jpg) | ![Puppeteer strikes Overseer](pictures/daimon.jpg) |
-| ![Urban Legend kicks Recreator](pictures/phantasma.jpg) | ![Choosing a fighter](pictures/select.jpg) |
+| ![Overseer cuts Phantom](pictures/corz.jpg) | ![Recreator cuts Eliminator](pictures/daimon.jpg) |
+| ![Urban Legend kicks Recreator](pictures/phantasma.jpg) | ![A lesson of the tutorial](pictures/tutorial.jpg) |
+
+![All nine variations](pictures/fighters.jpg)
 
 ## Start
 
@@ -28,7 +30,20 @@ Unpack the whole download first and keep the `assets` folder next to the game.
 - **Windows:** open `ParallaxFractures.exe`. The game is not signed, so Windows may ask first: "More info", then "Run anyway".
 - **Linux:** run `./ParallaxFractures`. It needs a Vulkan driver and glibc 2.28 or newer.
 
+## What it needs
+
+| | Minimum, 1280x720 at 60 | Recommended, 1920x1080 at 60 |
+|---|---|---|
+| System | Windows 10 or 11 (64 bit), or 64-bit Linux with glibc 2.28 | the same |
+| Processor | Core i5-3470 or Ryzen 3 1200 | Core i5-6500 or Ryzen 5 1600 |
+| Memory | 8 GB | 8 GB |
+| Graphics card | GeForce GTX 750 Ti or Radeon RX 560 | GeForce GTX 1650, GTX 1060 or Radeon RX 580 |
+
+Measured on two computers under Linux and worked out from those for the other cards.
+
 ## Play
+
+New here? The **Tutorial** on the main menu teaches everything in short lessons, with a chapter for each fighter.
 
 | Action | Player 1 | Player 2 | Pad |
 |---|---|---|---|
