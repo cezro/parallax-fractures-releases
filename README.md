@@ -3,25 +3,26 @@
 ![Title screen](pictures/title.jpg)
 
 A 2.5D fighting game with short motions, free chains and air dashes. Corz, Daimon and Phantasma, three variations each, on
-three stages.
+three stages, and a boss: Zero.
 
 **[Download the latest version](https://github.com/cezro/parallax-fractures-releases/releases/latest)** for Windows 10 and 11
 or Linux.
 
-[![Teaser video](pictures/teaser.jpg)](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)
+[![Teaser video](pictures/teaser.jpg)](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.3.0/Parallax-Fractures-Zero-teaser.mp4)
 
-**[Teaser video](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)**: 66 seconds of game footage with sound (MP4, 225 MB, downloads when clicked). Contains flashing lights. It was recorded with 0.1.0, before the fighters got their new looks.
+**[Teaser video](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.3.0/Parallax-Fractures-Zero-teaser.mp4)**: 45 seconds of game footage with sound (MP4, 156 MB, downloads when clicked). Contains flashing lights.
 
-This is an early playtest version, now 0.2.1. Balance, hit boxes and animation are still changing. If something feels wrong or breaks,
+This is an early playtest version, now 0.3.0. Balance, hit boxes and animation are still changing. If something feels wrong or breaks,
 please [write it down here](https://github.com/cezro/parallax-fractures-releases/issues): who you played, what you
 pressed and what happened.
 
 | | |
 |---|---|
+| ![The fight against Zero](pictures/zero.jpg) | ![Zero cuts the picture in two](pictures/last_stand.jpg) |
 | ![Overseer cuts Phantom](pictures/corz.jpg) | ![Recreator cuts Eliminator](pictures/daimon.jpg) |
 | ![Urban Legend kicks Recreator](pictures/phantasma.jpg) | ![A lesson of the tutorial](pictures/tutorial.jpg) |
 
-![All nine variations](pictures/fighters.jpg)
+![All nine variations, and Zero on the right](pictures/fighters.jpg)
 
 ## Start
 
@@ -62,6 +63,10 @@ New here? The **Tutorial** on the main menu teaches everything in short lessons,
 Hold back to block, down-back to block low. Tap forward twice to run, back twice to dash away. Any attack that touches goes on
 into another A, B or C, then into a special, then into a super. Every key can be changed under Controls, and all moves are in
 the game under Move list and in `Moves.md`. In Training, `F10` switches a fighter's install on.
+
+**Boss** on the main menu is the fight against Zero, whom only the computer plays. While the red ring stands around him strikes
+glance off: throw him, or wait until it is gone. When little is left of him he gets ready to cut everything in two, the
+screen included. You have three seconds to run up and stop him.
 
 ## Credits
 
