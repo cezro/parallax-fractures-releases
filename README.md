@@ -12,7 +12,7 @@ or Linux.
 
 **[Teaser video](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)**: 66 seconds of game footage with sound (MP4, 225 MB, downloads when clicked). Contains flashing lights. It was recorded with 0.1.0, before the fighters got their new looks.
 
-This is an early playtest version, now 0.2.0. Balance, hit boxes and animation are still changing. If something feels wrong or breaks,
+This is an early playtest version, now 0.2.1. Balance, hit boxes and animation are still changing. If something feels wrong or breaks,
 please [write it down here](https://github.com/cezro/parallax-fractures-releases/issues): who you played, what you
 pressed and what happened.
 
