@@ -8,6 +8,10 @@ three stages.
 **[Download the latest version](https://github.com/cezro/parallax-fractures-releases/releases/latest)** for Windows 10 and 11
 or Linux.
 
+[![Teaser video](pictures/teaser.jpg)](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)
+
+**[Teaser video](https://github.com/cezro/parallax-fractures-releases/releases/download/v0.1.0/Parallax-Fractures-teaser.mp4)**: 66 seconds of game footage with sound (MP4, 225 MB, downloads when clicked). Contains flashing lights.
+
 This is a first playtest version. Balance, hit boxes and animation are still changing. If something feels wrong or breaks,
 please [write it down here](https://github.com/cezro/parallax-fractures-releases/issues): who you played, what you
 pressed and what happened.
